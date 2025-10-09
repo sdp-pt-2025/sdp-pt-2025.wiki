@@ -1,0 +1,1 @@
+# Partner's tabs has a button not loading when trying to view a partner's profile once they have accepted. (user review)
